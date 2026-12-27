@@ -1,2 +1,2 @@
 # Block2
-jeux conway game of life 
+game of life implemented by c++ , and used in cesi blocks 
